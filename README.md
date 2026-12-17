@@ -218,21 +218,15 @@ lokesh = {
 
 ## 📊 GitHub Dashboard
 
+## 📊 GitHub Dashboard
+
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=d-lokesh4&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=d-lokesh4&show_icons=true&theme=tokyonight&hide_border=true&hide=contribs,prs&rank_icon=github" alt="GitHub stats"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=d-lokesh4&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=d-lokesh4&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=d-lokesh4&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=d-lokesh4&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Trophies"/>
+  <img width="95%" src="https://ghchart.rshah.org/36BCF7/d-lokesh4" alt="Contribution chart"/>
 </p>
 
 ---
